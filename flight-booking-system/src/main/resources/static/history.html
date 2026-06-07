@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Bookings</title>
+    <!-- We reuse the same stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to FlightBooker</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            
+            <!-- This nav section is identical to index.html -->
+            <div id="auth-links">
+                <a id="login-link" href="login.html">Login</a>
+                <a href="history.html" id="history-link" style="display: none;">My Bookings</a>
+                <span id="user-info" style="display: none;">
+                    Welcome, <strong id="username-display"></strong>!
+                    <a href="/logout" id="logout-link">Logout</a>
+                </span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <h2>My Booking History</h2>
+        <div id="history-container">
+            <!-- Bookings will be loaded here by history.js -->
+            <p id="loading-message">Loading your bookings...</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 FlightBooker</p>
+    </footer>
+
+    <!-- This page uses a NEW JavaScript file -->
+    <script src="history.js"></script>
+</body>
+</html> 
